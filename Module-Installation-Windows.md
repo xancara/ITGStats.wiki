@@ -42,6 +42,7 @@ straight into the File Explorer address bar and press Enter to jump there.
 3. Copy the downloaded **`ITGStats.lua`** into that `Modules` folder.
 
 ![File Explorer at Themes\Simply Love\Modules showing ITGStats.lua](images/win-02-themes-modules.png)
+
 *`<ITGmania>\Themes\Simply Love\Modules\ITGStats.lua`*
 
 > **If your ITGmania is under `C:\Program Files\`** (Windows may block writing there), put the
@@ -57,6 +58,7 @@ straight into the File Explorer address bar and press Enter to jump there.
 3. Open it, **paste** the config you copied from the Twitch config page, and save.
 
 ![File Explorer at %APPDATA%\ITGmania\Save showing itgstats.ini](images/win-01-appdata-save.png)
+
 *`%APPDATA%\ITGmania\Save\itgstats.ini`*
 
 > **Avoid a hidden `.txt` extension.** In File Explorer, turn on
@@ -79,6 +81,7 @@ HttpAllowHosts=*.groovestats.com,*.itgmania.com,*.smrequests.com
 ```
 
 ![Preferences.ini open in a text editor showing HttpAllowHosts](images/win-03-preferences-httpallowhosts.png)
+
 *Add the host to `HttpAllowHosts` (keep existing entries).*
 
 Skip to [Verify and go live](Verify-and-Go-Live).
@@ -113,6 +116,7 @@ install above: `HttpEnabled=1` and add the stats host to `HttpAllowHosts`.
 > ITGmania reads and writes `Save\` inside the ITGmania folder instead of `%APPDATA%`.
 
 ![Portable.ini in the ITGmania program folder](images/win-04-portable-ini.png)
+
 *`Portable.ini` sits in the ITGmania root, next to `Program\`.*
 
 ---
