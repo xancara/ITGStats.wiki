@@ -19,6 +19,7 @@ Go to the **Creator Dashboard** (<https://dashboard.twitch.tv>). In the left sid
 expand **Extensions** and open the **Extensions** page.
 
 ![Creator Dashboard with the Extensions section open in the left sidebar](images/twitch-01-dashboard-extensions.png)
+
 *Creator Dashboard -> Extensions.*
 
 ### 2. Find ITG Stats
@@ -26,6 +27,7 @@ expand **Extensions** and open the **Extensions** page.
 Open the **Discovery** (browse) tab and search for **ITG Stats**.
 
 ![Extensions Discovery tab with "ITG Stats" typed into the search box](images/twitch-02-discovery-search.png)
+
 *Extensions -> Discovery -> search "ITG Stats".*
 
 ### 3. Install it
@@ -33,6 +35,7 @@ Open the **Discovery** (browse) tab and search for **ITG Stats**.
 Open the ITG Stats extension and click **Install**.
 
 ![ITG Stats extension detail page with the Install button highlighted](images/twitch-03-install.png)
+
 *Click Install on the ITG Stats extension.*
 
 ### 4. Activate it as a video overlay
@@ -41,12 +44,13 @@ Go to the **My Extensions** tab. Find ITG Stats, click **Activate**, and choose
 **Set as Overlay 1** (ITG Stats is a video-overlay extension).
 
 ![My Extensions tab, ITG Stats card, Activate dropdown showing "Set as Overlay 1"](images/twitch-04-my-extensions-activate.png)
+
 *My Extensions -> Activate -> Set as Overlay 1.*
 
 > **Tip:** If a slot is already taken by another overlay, pick a free Overlay slot. Only one
 > video overlay can occupy a given slot at a time.
 
-### 5. (Optional) Position the pill
+### 5. (Optional) Position the pill (Coming Soon™)
 
 Use the extension's **Configure -> Set Position** (or the live "Set Position" control) to
 place the "ITG Stats" pill where you want it on your layout. The pill stays out of the way
@@ -62,12 +66,14 @@ Still under **My Extensions** (or from the extension's gear/settings), open ITG 
 **Configure** page.
 
 ![Locating the Configure option on the ITG Stats extension](images/twitch-05-config-open.png)
+
 *Open the ITG Stats Configure page.*
 
 When the page loads it authorizes automatically. The **Status** card shows your current
 state - the first time, it reads "No key yet - generate one below."
 
 ![ITG Stats config page: Status card and the "Generate key" button](images/twitch-06-config-generate-key.png)
+
 *The config page before a key exists.*
 
 ### 7. Generate the key
@@ -80,6 +86,7 @@ Click **Generate key**. The page then shows, on this page only:
 - A **Copy itgstats.ini** button.
 
 ![Config page after generating: the one-time key, the pre-filled itgstats.ini text box, and the Copy button](images/twitch-07-config-key-ini.png)
+
 *After Generate key: copy the pre-filled itgstats.ini.*
 
 Click **Copy itgstats.ini**. You'll paste this into a file on your gaming PC in the next
@@ -114,6 +121,7 @@ the **Status** card flips to **"Game connected - live now"**. That's the quickes
 confirm the whole chain works end to end.
 
 ![Config page Status card reading "Game connected - live now"](images/twitch-08-config-live-status.png)
+
 *The Status card once ITGmania has connected.*
 
 ---

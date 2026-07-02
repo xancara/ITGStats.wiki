@@ -43,6 +43,7 @@ cp ~/Downloads/ITGStats.lua ~/.itgmania/"Themes/Simply Love/Modules/"
 contains a space.)
 
 ![File manager at ~/.itgmania/Themes/Simply Love/Modules showing ITGStats.lua](images/linux-02-themes-modules.png)
+
 *`~/.itgmania/Themes/Simply Love/Modules/ITGStats.lua`*
 
 ### 2. Save your key file
@@ -57,6 +58,7 @@ $EDITOR ~/.itgmania/Save/itgstats.ini    # paste, then save
 ```
 
 ![File manager at ~/.itgmania/Save showing itgstats.ini](images/linux-01-itgmania-save.png)
+
 *`~/.itgmania/Save/itgstats.ini`*
 
 ### 3. Allow the connection
@@ -73,6 +75,7 @@ HttpAllowHosts=*.groovestats.com,*.itgmania.com,*.smrequests.com
 ```
 
 ![Preferences.ini open showing HttpAllowHosts on Linux](images/linux-03-preferences.png)
+
 *Add `extension.smrequests.com` to `HttpAllowHosts`.*
 
 Skip to [Verify and go live](Verify-and-Go-Live).

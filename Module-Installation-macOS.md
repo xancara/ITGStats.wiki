@@ -45,6 +45,7 @@ can add the module in your Library without touching `ITGmania.app`.
 2. Copy the downloaded **`ITGStats.lua`** into that `Modules` folder.
 
 ![Finder at ~/Library/Application Support/ITGmania/Themes/Simply Love/Modules with ITGStats.lua](images/mac-02-themes-modules.png)
+
 *`~/Library/Application Support/ITGmania/Themes/Simply Love/Modules/ITGStats.lua`*
 
 > Advanced users *can* place the module inside the bundle at
@@ -60,6 +61,7 @@ can add the module in your Library without touching `ITGmania.app`.
    into it. Save it.
 
 ![Finder at ~/Library/Application Support/ITGmania/Save showing itgstats.ini](images/mac-01-appsupport-save.png)
+
 *`~/Library/Application Support/ITGmania/Save/itgstats.ini`*
 
 > **Use a plain-text editor.** TextEdit defaults to Rich Text (`.rtf`). Either use
@@ -80,6 +82,7 @@ HttpAllowHosts=*.groovestats.com,*.itgmania.com,*.smrequests.com
 ```
 
 ![Preferences.ini open showing HttpAllowHosts on macOS](images/mac-03-preferences.png)
+
 *Add `extension.smrequests.com` to `HttpAllowHosts`.*
 
 Skip to [Verify and go live](Verify-and-Go-Live).
