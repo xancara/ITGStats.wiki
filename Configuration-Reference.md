@@ -51,7 +51,7 @@ ITGmania only connects to hosts you've explicitly allowed. Two keys matter:
 
 ```ini
 HttpEnabled=1
-HttpAllowHosts=*.groovestats.com,*.itgmania.com,extension.smrequests.com
+HttpAllowHosts=*.groovestats.com,*.itgmania.com,*.smrequests.com
 ```
 
 | Key | Set to | Notes |

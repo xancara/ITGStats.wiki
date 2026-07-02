@@ -69,7 +69,7 @@ at startup):
 
 ```ini
 HttpEnabled=1
-HttpAllowHosts=*.groovestats.com,*.itgmania.com,extension.smrequests.com
+HttpAllowHosts=*.groovestats.com,*.itgmania.com,*.smrequests.com
 ```
 
 ![Preferences.ini open showing HttpAllowHosts on Linux](images/linux-03-preferences.png)

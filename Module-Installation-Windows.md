@@ -75,7 +75,7 @@ are read only at startup). Find the two keys and make sure:
 
 ```ini
 HttpEnabled=1
-HttpAllowHosts=*.groovestats.com,*.itgmania.com,extension.smrequests.com
+HttpAllowHosts=*.groovestats.com,*.itgmania.com,*.smrequests.com
 ```
 
 ![Preferences.ini open in a text editor showing HttpAllowHosts](images/win-03-preferences-httpallowhosts.png)
