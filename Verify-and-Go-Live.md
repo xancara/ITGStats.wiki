@@ -41,11 +41,11 @@ If you'd rather confirm from inside the game, or you're diagnosing a problem, tu
 
    | Indicator | Meaning |
    |---|---|
-   | green - **TwitchStats: connected** | You're good to go. |
-   | yellow - **TwitchStats: connecting...** | Still trying (server/network not reachable yet, or retrying with backoff). |
-   | red - **TwitchStats: off** | Dormant. A startup message and `Logs/log.txt` say why (bad key, blocked host, etc.). |
+   | green - **ITGStats: connected** | You're good to go. |
+   | yellow - **ITGStats: connecting...** | Still trying (server/network not reachable yet, or retrying with backoff). |
+   | red - **ITGStats: off** | Dormant. A startup message and `Logs/log.txt` say why (bad key, blocked host, etc.). |
 
-![Song-select screen with the green "TwitchStats: connected" indicator in the top-left](images/verify-01-debug-indicator.png)
+![Song-select screen with the green "ITGStats: connected" indicator in the top-left](images/verify-01-debug-indicator.png)
 
 *The Debug indicator, top-left of the song wheel.*
 
