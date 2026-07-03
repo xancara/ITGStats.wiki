@@ -17,6 +17,7 @@ The fastest way to confirm the whole chain is the **Twitch config page**:
 3. The **Status** card should flip to **"Game connected - live now."**
 
 ![Config page Status card reading "Game connected - live now"](images/twitch-08-config-live-status.png)
+
 *Status on the config page once ITGmania has connected.*
 
 If it does, you're done - go play. Within a couple of seconds of each song, your viewers'
@@ -45,6 +46,7 @@ If you'd rather confirm from inside the game, or you're diagnosing a problem, tu
    | red - **TwitchStats: off** | Dormant. A startup message and `Logs/log.txt` say why (bad key, blocked host, etc.). |
 
 ![Song-select screen with the green "TwitchStats: connected" indicator in the top-left](images/verify-01-debug-indicator.png)
+
 *The Debug indicator, top-left of the song wheel.*
 
 4. Once you've confirmed it works, **remove the `Debug=true` line** (or set it to `false`) to
@@ -63,6 +65,7 @@ If you'd rather confirm from inside the game, or you're diagnosing a problem, tu
    itself.
 
 ![The ITG Stats pill and session panel on a live stream](images/twitch-09-overlay-live.png)
+
 *The overlay as viewers see it during a session.*
 
 That's it - once configured, it just works every time you stream. Your key persists; you only
