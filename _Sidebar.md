@@ -22,5 +22,5 @@
 
 ---
 *ITGmania >= 1.2.0 - Simply Love >= 5.8.1*
-*Digital Dance >= 1.1.5 (ITGStats-DD.lua)*
+*Digital Dance >= 1.1.5 (ITGStats-DD.lua, needs more testing)*
 *(tested on ITGmania 1.3.x / Simply Love 5.9.x)*

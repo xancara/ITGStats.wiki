@@ -2,7 +2,8 @@
 
 ITG Stats is a Twitch extension - a **video overlay**, or a **panel** under the stream,
 and on the **Twitch mobile apps** - that shows your live ITGmania session stats to viewers, paired with a drop-in Simply Love module that streams the data from your
-game.
+game. (The Digital Dance theme is supported too, with its own module file - see
+[below](#digital-dance-theme-support-needs-more-testing).)
 
 - **Ready to install?** Jump to [Twitch extension setup](Twitch-Extension-Setup).
 - **Just browsing?** Read on for what viewers see and how your data is handled.
@@ -95,6 +96,19 @@ Simply Love itself uses. It runs inside ITGmania while you play and:
 Nothing secret is stored in the module file itself - your channel's key lives only in a
 small `itgstats.ini` you generate from the extension's config page.
 
+### Digital Dance theme support (needs more testing)
+
+Players on the **Digital Dance** theme (1.1.5 or later) use a separate build of the module,
+**`ITGStats-DD.lua`**, installed in `Themes/Digital Dance/Modules/` instead of
+`ITGStats.lua` - see [Digital Dance theme](Module-Installation#digital-dance-theme).
+
+Digital Dance support is new and **needs more testing**. It has passed our automated tests
+and early in-game testing, but it hasn't had the wide real-world use the Simply Love module
+has. If something looks wrong on stream while you play Digital Dance (judgments,
+scores, courses, or the on-wheel indicator), please report it on
+[GitHub issues](https://github.com/xancara/ITGStats/issues) and mention that you're on
+Digital Dance.
+
 ---
 
 ## Privacy and data handling
@@ -130,6 +144,7 @@ small `itgstats.ini` you generate from the extension's config page.
 |---|---|---|
 | ITGmania | 1.2.0 | Built-in WebSocket support was added in 1.2.0. |
 | Simply Love | 5.8.1 | The `itgmania-release` line. ArrowCloud/Zmod >= 5.8.1 also works. |
+| *or* Digital Dance | 1.1.5 | Uses its own module file, `ITGStats-DD.lua`. **Needs more testing** - see [Digital Dance theme support](#digital-dance-theme-support-needs-more-testing). |
 | Game mode | ITG or FA+ | Courses/marathons are recorded per song. Casual mode sends scores only (and no course play); demo/attract and routine mode are ignored. |
 | Network | Outbound 443 | No inbound ports or port forwarding. |
 

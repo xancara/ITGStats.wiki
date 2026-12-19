@@ -32,7 +32,9 @@ The per-OS pages tell you exactly where `Themes/` and `Save/` live on your syste
 ### Digital Dance theme
 
 Playing on the **Digital Dance** theme (1.1.5 or later) instead of Simply Love? Use the
-Digital Dance build of the module:
+Digital Dance build of the module. Digital Dance support **needs more testing** - it works
+in early in-game testing, but please report anything that looks off (see
+[Overview](Overview#digital-dance-theme-support-needs-more-testing)).
 
 | File | Goes in |
 |---|---|
