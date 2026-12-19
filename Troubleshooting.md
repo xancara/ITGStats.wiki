@@ -42,8 +42,13 @@ actually running **portable**, or vice-versa).
   [what am I?](Module-Installation#full-install-vs-portable---which-am-i)
 - Recheck the exact folders: [Windows](Module-Installation-Windows) -
   [macOS](Module-Installation-macOS) - [Linux](Module-Installation-Linux)
-- The module (`ITGStats.lua`) must be in `Themes/Simply Love/Modules/`; `itgstats.ini` and
+- The module (`ITGStats.lua`) must be in `Themes/Simply Love/Modules/` (on the Digital Dance
+  theme: `ITGStats-DD.lua` in `Themes/Digital Dance/Modules/`); `itgstats.ini` and
   `Preferences.ini` must be in the same `Save/` folder as each other.
+- **Digital Dance players:** if the judgments on stream look shifted one column (Fantastics
+  showing as Excellents, and so on) or the on-wheel indicator never appears, you're running
+  the Simply Love `ITGStats.lua` - swap it for `ITGStats-DD.lua`
+  ([Digital Dance theme](Module-Installation#digital-dance-theme)).
 
 ---
 

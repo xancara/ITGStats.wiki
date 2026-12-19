@@ -121,6 +121,7 @@ Rules to know:
 | File | Location |
 |---|---|
 | `ITGStats.lua` (module) | `Themes/Simply Love/Modules/` |
+| `ITGStats-DD.lua` (module, Digital Dance theme only) | `Themes/Digital Dance/Modules/` |
 | `itgstats.ini` (this file) | your `Save/` folder |
 | `Preferences.ini` | your `Save/` folder (already exists) |
 

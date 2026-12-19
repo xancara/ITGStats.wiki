@@ -38,7 +38,7 @@ The [Configuration reference](Configuration-Reference) explains every option in
 | Requirement | Notes |
 |---|---|
 | **ITGmania >= 1.2.0** | Free, open source (Windows / macOS / Linux). The module uses ITGmania's built-in WebSocket support, added in 1.2.0. Tested against 1.3.x. <https://www.itgmania.com/> |
-| **Simply Love >= 5.8.1** | The standard ITGmania theme, bundled with ITGmania 1.2.0+. ArrowCloud/Zmod >= 5.8.1 also works. Tested against 5.9.x. |
+| **Simply Love >= 5.8.1** | The standard ITGmania theme, bundled with ITGmania 1.2.0+. ArrowCloud/Zmod >= 5.8.1 also works. Tested against 5.9.x. **Digital Dance >= 1.1.5** works with its own module file, `ITGStats-DD.lua` - see [Digital Dance theme](Module-Installation#digital-dance-theme). |
 | **The `ITGStats.lua` module** | One file, dropped into the theme. Download from <https://github.com/xancara/ITGStats/blob/main/module/ITGStats.lua> |
 | **The "ITG Stats" Twitch extension** | Installed and activated on your channel as a video overlay (or a panel under the stream); works in the Twitch mobile apps too. |
 | **Outbound HTTPS/WSS** | Your PC reaches the stats server on port 443. No inbound ports, no port forwarding. |

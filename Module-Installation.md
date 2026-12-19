@@ -29,6 +29,25 @@ So every install is really just:
 
 The per-OS pages tell you exactly where `Themes/` and `Save/` live on your system.
 
+### Digital Dance theme
+
+Playing on the **Digital Dance** theme (1.1.5 or later) instead of Simply Love? Use the
+Digital Dance build of the module:
+
+| File | Goes in |
+|---|---|
+| `ITGStats-DD.lua` (download from <https://github.com/xancara/ITGStats/blob/main/module/ITGStats-DD.lua>) | `Themes/Digital Dance/Modules/` |
+
+Everything else - `itgstats.ini`, `Preferences.ini`, the per-OS steps - is identical; just
+read `Digital Dance` wherever the steps say `Simply Love`.
+
+- **Why a separate file?** Digital Dance names its game mode, EX-score option and song
+  wheel differently from Simply Love. The plain `ITGStats.lua` loads there but reports your
+  judgments one window off and won't show the on-wheel indicator.
+- **One module file per theme.** Never put both files in the same `Modules` folder. If you
+  switch between both themes, put `ITGStats.lua` in Simply Love's folder and
+  `ITGStats-DD.lua` in Digital Dance's - they share the same `itgstats.ini`.
+
 ---
 
 ## Full install vs. portable - which am I?

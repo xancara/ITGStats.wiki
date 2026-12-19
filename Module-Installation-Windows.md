@@ -31,6 +31,11 @@ straight into the File Explorer address bar and press Enter to jump there.
 > `%APPDATA%\...` path into the address bar. If you prefer to browse, enable
 > **View -> Show -> Hidden items** in File Explorer.
 
+> **Digital Dance theme?** Wherever this page says `Themes/Simply Love/Modules/`, use
+> `Themes/Digital Dance/Modules/` instead, and drop in **`ITGStats-DD.lua`** (not
+> `ITGStats.lua`). The key file and `Preferences.ini` steps are unchanged. See
+> [Install the game module](Module-Installation#digital-dance-theme).
+
 ---
 
 ## Full install (recommended)

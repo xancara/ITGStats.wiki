@@ -25,6 +25,11 @@ executable.
 > **`~/.itgmania` is a hidden dotfolder.** In a file manager, press **Ctrl+H** to show hidden
 > files, or just use a terminal. All paths below use `~` for your home directory.
 
+> **Digital Dance theme?** Wherever this page says `Themes/Simply Love/Modules/`, use
+> `Themes/Digital Dance/Modules/` instead, and drop in **`ITGStats-DD.lua`** (not
+> `ITGStats.lua`). The key file and `Preferences.ini` steps are unchanged. See
+> [Install the game module](Module-Installation#digital-dance-theme).
+
 ---
 
 ## Full install (recommended)

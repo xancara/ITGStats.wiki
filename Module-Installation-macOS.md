@@ -27,6 +27,11 @@ never have to modify the app bundle itself.
 > Folder...** (Shift+Cmd+G), paste the path, and press Enter. You can also hold **Option**
 > while clicking the Finder **Go** menu to reveal the Library entry.
 
+> **Digital Dance theme?** Wherever this page says `Themes/Simply Love/Modules/`, use
+> `Themes/Digital Dance/Modules/` instead, and drop in **`ITGStats-DD.lua`** (not
+> `ITGStats.lua`). The key file and `Preferences.ini` steps are unchanged. See
+> [Install the game module](Module-Installation#digital-dance-theme).
+
 ---
 
 ## Full install (recommended)
