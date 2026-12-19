@@ -38,10 +38,10 @@ Open the ITG Stats extension and click **Install**.
 
 *Click Install on the ITG Stats extension.*
 
-### 4. Activate it as a video overlay
+### 4. Activate it as a video overlay (or a panel)
 
 Go to the **My Extensions** tab. Find ITG Stats, click **Activate**, and choose
-**Set as Overlay 1** (ITG Stats is a video-overlay extension).
+**Set as Overlay 1** - the recommended mode, with the "ITG Stats" pill over the video.
 
 ![My Extensions tab, ITG Stats card, Activate dropdown showing "Set as Overlay 1"](images/twitch-04-my-extensions-activate.png)
 
@@ -50,11 +50,42 @@ Go to the **My Extensions** tab. Find ITG Stats, click **Activate**, and choose
 > **Tip:** If a slot is already taken by another overlay, pick a free Overlay slot. Only one
 > video overlay can occupy a given slot at a time.
 
-### 5. (Optional) Position the pill (Coming Soon™)
+#### Panel instead of an overlay
 
-Use the extension's **Configure -> Set Position** (or the live "Set Position" control) to
-place the "ITG Stats" pill where you want it on your layout. The pill stays out of the way
-of the player's channel info, LIVE badge, and control menus.
+From the same **Activate** dropdown you can pick a **Panel** slot instead. ITG Stats then
+sits in a box in the panels under your stream rather than over the video:
+
+- The session list is **always open** - no pill, no click. Viewers scroll it inside the
+  box, and click any finished song for its full breakdown (**Back** returns to the list).
+- With several profiles (or a tournament), a drop-down at the top switches between them.
+- When no game session is running, the panel shows **"Waiting for a session..."**
+  instead of disappearing, so the box never collapses on your page.
+
+<img src="images/panel-02-session.png" alt="The ITG Stats panel: the profile picker, session totals, a song in progress and three finished songs" width="318"> <img src="images/panel-01-waiting.png" alt="The ITG Stats panel before a session: Waiting for a session" width="318">
+
+*The panel during a session (left) and with no session running (right).*
+
+A panel is a good choice if your stream layout already fills the corners, or if you want
+the stats readable without a click. Everything else on this page works the same.
+
+#### Twitch mobile apps
+
+Viewers on the **Twitch mobile apps** (iOS and Android) get a phone layout automatically,
+whether you activated ITG Stats as an overlay or a panel - there is nothing to set up.
+It uses the same tabs, song list and per-song breakdown as the other views, with larger
+text and touch targets, and it fills the space Twitch gives it and scrolls.
+
+<img src="images/mobile-01-session.png" alt="ITG Stats in the Twitch mobile app layout: session list" width="300"> <img src="images/mobile-02-detail.png" alt="ITG Stats in the Twitch mobile app layout: a song's breakdown" width="300">
+
+*The mobile layout: the session (left) and a song's breakdown (right).*
+
+### 5. (Optional) Position the pill
+
+Overlay only (a panel has no pill). On the extension's **Configure** page, use the
+**Overlay position** picker to choose which
+corner the "ITG Stats" pill sits in - top-left, top-right, bottom-left, or bottom-right. A
+small preview shows the chosen corner, and the overlay updates right away. Every corner
+stays out of the way of the player's channel info, LIVE badge, and control menus.
 
 ---
 
@@ -111,6 +142,30 @@ Url=wss://extension.smrequests.com/ingest
 
 The host part - `extension.smrequests.com` - is the one you'll allow in ITGmania's network
 preferences later. Keep it in mind; the module install page walks you through it.
+
+---
+
+## C. (Optional) Tournament mode
+
+Running or joining a **multi-machine event**? The Configure page has a **Tournament mode**
+card:
+
+1. Get a tournament key from the event organizer - or request one at
+   <https://extension.smrequests.com/tournament-request.html> (shown once; a human
+   approves every request, so it starts as *pending*).
+2. Paste it into the Tournament mode card. The generated `itgstats.ini` above updates
+   live: it gains a `TournamentKey=` line and switches `ShareProfileNames=1` - tournament
+   scores are grouped by player profile name, so sharing is required (a notice on the
+   card reminds you). Copy the updated ini to each machine.
+3. The **Status** card then tracks the tournament connection: *"not approved yet"* while
+   pending, then the tournament's name and dates once your machine attaches. Viewers get
+   a **Tournament** tab automatically; public results live at
+   <https://extension.smrequests.com/tournaments.html> for ~60 days after the event.
+
+See the [Tournament organizer guide](Tournament-Organizer-Guide) for the whole event
+setup (with screenshots), and the
+[Configuration reference](Configuration-Reference#tournament-mode) for the ini details
+(including the optional `MachineId=` label).
 
 ---
 

@@ -1,7 +1,7 @@
 # Overview
 
-ITG Stats is a Twitch **video-overlay** extension that shows your live ITGmania session
-stats to viewers, paired with a drop-in Simply Love module that streams the data from your
+ITG Stats is a Twitch extension - a **video overlay**, or a **panel** under the stream,
+and on the **Twitch mobile apps** - that shows your live ITGmania session stats to viewers, paired with a drop-in Simply Love module that streams the data from your
 game.
 
 - **Ready to install?** Jump to [Twitch extension setup](Twitch-Extension-Setup).
@@ -22,7 +22,14 @@ active session, the overlay hides itself completely, so it never clutters your l
 - The score on each song (ITG percent and **EX score** when EX scoring is on), letter
   grade, restart count, and notes hit / total.
 - Live "playing" status on the song in progress, updating as you play.
-- Session totals: songs played, average score, total notes hit, and session duration.
+- Session totals: songs played, average score, steps hit ("Completed / Total" - Total also
+  counts steps from attempts you restarted mid-song), and session duration. The average
+  skips 0.00 bail-outs and autoplay watches.
+- Songs watched under **autoplay** are dimmed and tagged "AUTO".
+- A **100% score gets a gold shining outline** (a "quad"), a **100% EX score a purple one**
+  (a "quint").
+- **Courses and marathons** render as a group: a header with the course name, progress
+  ("2/4"), and the running course total, each song listed underneath with its own score.
 
 **Per-song detail** - viewers click any completed song to see the full
 Simply-Love-style evaluation, reproduced faithfully:
@@ -38,9 +45,37 @@ Simply-Love-style evaluation, reproduced faithfully:
   misses-because-held, mirroring SL's per-column pane.
 - The **stream breakdown** and the **modifiers** you used.
 
+On **very long songs** - marathons and full-length charts, the longest of which run several
+hours with hundreds of thousands of note timings - only the **scatter's hit dots** are
+sampled, because one dot per note is far too many to send in full. Everything else stays
+exact: the histogram and the timing stats (mean, median, standard deviation, worst hit) are
+counted over every single hit, and the density graph averages each group of measures rather
+than skipping any, so a repeating burst pattern still reads as one. Every **miss** is always
+shown, so the red miss markers keep matching the miss count next to them. The scatter just
+shows the same spread at slightly lower dot density. Ordinary-length songs are unaffected -
+every point is sent.
+
 **Multiple profiles** - if you enable profile names (see the
 [Configuration reference](Configuration-Reference)), each profile that submits scores gets
 its own tab. The overlay automatically follows the viewer's Twitch **light/dark theme**.
+
+**Tournament tab** - when your machine is part of a multi-machine event (see the
+[Tournament organizer guide](Tournament-Organizer-Guide)), viewers get an extra
+"Tournament" tab: the event's name and dates, a leaderboard of head-to-head wins, the
+**current matches** on every cabinet with live scores, and the latest plays from every
+machine combined, grouped by player name. Full results, standings and per-match charts
+also live on public pages for ~60 days after the event (see
+[Tournament pages](Tournament-Pages)).
+
+**Panel and mobile** - besides the video overlay, the extension can be activated as a
+**panel** under the stream (always open, no click needed; it shows "Waiting for a
+session..." between sessions), and it works in the **Twitch mobile apps** with a
+touch-friendly layout. Both show the same tabs, songs, per-song breakdowns and
+Tournament tab as the overlay. Setup and screenshots:
+[Panel instead of an overlay](Twitch-Extension-Setup#panel-instead-of-an-overlay) and
+[Twitch mobile apps](Twitch-Extension-Setup#twitch-mobile-apps).
+
+<img src="images/panel-02-session.png" alt="The ITG Stats panel during a session" width="318"> <img src="images/mobile-01-session.png" alt="ITG Stats in the Twitch mobile app layout" width="300">
 
 ---
 
@@ -77,8 +112,15 @@ small `itgstats.ini` you generate from the extension's config page.
 - **Key security:** your channel's API key is shown once, stored only as a salted hash on
   the server, and can be regenerated at any time from the config page (which immediately
   invalidates the old one).
-- **Not recorded:** course mode and demo/attract play are intentionally ignored. Casual
-  game mode sends scores only (Simply Love doesn't track timing detail there).
+- **Not recorded:** demo/attract play and Simply Love's routine mode (two players sharing
+  one chart) are intentionally ignored. Casual game mode sends scores only (Simply Love
+  doesn't track timing detail there). Courses/marathons **are** recorded per song - but
+  without the per-song detail view (the game only keeps that data for the course as a
+  whole).
+- **Tournament mode is opt-in:** entering a `TournamentKey` publishes your machine's plays
+  to the event's combined feed and public results pages for ~60 days after the event,
+  grouped by player profile name (`ShareProfileNames=1` required). Only what the overlay
+  already shows is published.
 
 ---
 
@@ -88,7 +130,7 @@ small `itgstats.ini` you generate from the extension's config page.
 |---|---|---|
 | ITGmania | 1.2.0 | Built-in WebSocket support was added in 1.2.0. |
 | Simply Love | 5.8.1 | The `itgmania-release` line. ArrowCloud/Zmod >= 5.8.1 also works. |
-| Game mode | ITG or FA+ | Casual mode sends scores only; course/demo are ignored. |
+| Game mode | ITG or FA+ | Courses/marathons are recorded per song. Casual mode sends scores only (and no course play); demo/attract and routine mode are ignored. |
 | Network | Outbound 443 | No inbound ports or port forwarding. |
 
 Next: [Twitch extension setup](Twitch-Extension-Setup).

@@ -47,7 +47,8 @@ If you'd rather confirm from inside the game, or you're diagnosing a problem, tu
 
 ![Song-select screen with the green "ITGStats: connected" indicator in the top-left](images/verify-01-debug-indicator.png)
 
-*The Debug indicator, top-left of the song wheel.*
+*The Debug indicator, top-left of the song wheel. It shows on the **course wheel** too, so
+you can confirm the connection before starting a course or marathon.*
 
 4. Once you've confirmed it works, **remove the `Debug=true` line** (or set it to `false`) to
    keep the screen clean on stream. The config page never writes this line - it's yours to add
@@ -60,13 +61,21 @@ If you'd rather confirm from inside the game, or you're diagnosing a problem, tu
 1. Start your stream as usual.
 2. Play. The "ITG Stats" pill appears on the overlay while you have an active session; each
    song's score, grade, and full evaluation detail show up for viewers within ~2 seconds of
-   the event.
+   the event. **Courses and marathons** appear as a group - a course header with the running
+   total, each song listed under it - and the header opens a breakdown for the whole run.
 3. When you stop playing / leave to the title menu, the session ends and the overlay hides
-   itself.
+   itself. (In **non-event mode** a long song eats more than one stage, so the game can go to
+   its "game over" screen right after a marathon; the session ends there and a fresh one
+   starts at the next wheel. That is the game's stage budget, not a dropped connection.)
 
 ![The ITG Stats pill and session panel on a live stream](images/twitch-09-overlay-live.png)
 
 *The overlay as viewers see it during a session.*
+
+Activated as a **panel**? Look under the stream instead: the panel shows the same list,
+always open, and reads "Waiting for a session..." until you play. To see the **mobile**
+layout, open your channel in the Twitch app on a phone. Screenshots of both are on
+[Twitch extension setup](Twitch-Extension-Setup#panel-instead-of-an-overlay).
 
 That's it - once configured, it just works every time you stream. Your key persists; you only
 revisit the config page if you want to rotate it.
@@ -77,4 +86,8 @@ revisit the config page if you want to rotate it.
 
 - Indicator stuck on **yellow**, or the config page never says "live"? See
   [Troubleshooting](Troubleshooting).
+- Playing a **tournament**? The config page's Status card names the event once your key
+  attaches, and says why if it doesn't (pending approval, wrong key, expired). A tournament
+  key never affects your normal streaming either way - see the
+  [Tournament organizer guide](Tournament-Organizer-Guide#step-5---check-every-cabinet-before-doors-open).
 - Need to change an option? See the [Configuration reference](Configuration-Reference).

@@ -22,6 +22,22 @@ other channels). **Never** leave a full, un-blurred `itgs_...` key visible in a 
 | `twitch-08-config-live-status.png` | The **Status** card reading **"Game connected - live now"** (capture while the game is connected). |
 | `twitch-09-overlay-live.png` | The ITG Stats pill + session panel as it appears on the live stream/overlay. |
 
+## Panel and mobile - used by `Twitch-Extension-Setup.md`, `Overview.md` and `Tournament-Pages.md`
+
+Captured 2026-12-18 the same way as the tournament shots below: `panel.html` /
+`mobile.html` loaded under the production origin with Twitch's own query parameters
+(`anchor=panel`, `platform=mobile`), fed by simulated cabinets on a local stats server,
+at 2x pixel density (the pages show them at 318 / 300-390 px wide with `<img width>`).
+
+| Filename | What to capture |
+|---|---|
+| `panel-01-waiting.png` | Panel (318x496) with no session: "Waiting for a session...". |
+| `panel-02-session.png` | Panel (318x496) mid-session: profile drop-down, totals, a song **playing**, finished songs. |
+| `panel-03-detail.png` | Panel (318x496) with a finished song's breakdown open (spare; not used on a page yet). |
+| `mobile-01-session.png` | Mobile layout (390 px wide, portrait): the session list. |
+| `mobile-02-detail.png` | Mobile layout: a finished song's breakdown. |
+| `mobile-03-tournament.png` | Mobile layout on the **Tournament** tab: name, dates, results link, Leaders, Current matches, Recent plays. |
+
 ## Windows - used by `Module-Installation-Windows.md`
 
 | Filename | What to capture |
@@ -51,4 +67,26 @@ other channels). **Never** leave a full, un-blurred `itgs_...` key visible in a 
 
 | Filename | What to capture |
 |---|---|
-| `verify-01-debug-indicator.png` | Song-select screen with the green **TwitchStats: connected** indicator in the top-left (needs `Debug=true`). |
+| `verify-01-debug-indicator.png` | Song-select screen with the green **ITGStats: connected** indicator in the top-left (needs `Debug=true`). |
+
+## Tournaments - used by `Tournament-Organizer-Guide.md` and `Tournament-Pages.md`
+
+Captured 2026-12-18 from a simulated event on a local copy of the stats server
+(`tools/` sim-game cabinets, headless Edge, pages loaded under the production origin);
+all keys are masked. The pending-state shot comes from a separate channel, so its test
+players never reach the leaderboard in the later shots.
+
+| Filename | What to capture |
+|---|---|
+| `tournament-01-request-form.png` | `tournament-request.html` filled in (name, dates, Scoring = EX score, contact). |
+| `tournament-02-request-key.png` | The "Your tournament key" box after **Request key**. **Mask the key.** |
+| `tournament-03-config-card.png` | Config page **Tournament mode** card with a key pasted and the ShareProfileNames notice. **Mask the key.** |
+| `tournament-04-config-ini.png` | Config page **API key** card: the generated ini including `TournamentKey=`. **Mask both keys.** |
+| `tournament-05-config-status.png` | Config page **Status** card: game connected + "Tournament: <name> ... attached". |
+| `tournament-06-overlay-tab.png` | Overlay (panel view) on the **Tournament** tab: name, dates, the **Full results on extension.smrequests.com ↗** link, Leaders (wins / matches), Current matches, Recent plays. |
+| `tournament-07-results-live.png` | `tournament.html?id=...` while live: Current matches cards above the match list. |
+| `tournament-08-results-matches.png` | Results page **Matches** view with winners highlighted. |
+| `tournament-09-results-players.png` | Results page **Players** view: Standings + one expanded player. |
+| `tournament-10-results-match.png` | Results page match detail: both players' charts side by side. |
+| `tournament-11-public-list.png` | `tournaments.html` with an event and its **live** badge. |
+| `tournament-12-config-pending.png` | Config page **Status** card after a cabinet connected with a not-yet-approved key: "Tournament key not approved yet ...". |

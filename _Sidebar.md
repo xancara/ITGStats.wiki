@@ -13,8 +13,13 @@
 - [3. Configuration reference](Configuration-Reference)
 - [4. Verify and go live](Verify-and-Go-Live)
 
+**Tournaments**
+- [Organizer guide](Tournament-Organizer-Guide)
+- [Tournament pages](Tournament-Pages)
+
 **Help**
 - [Troubleshooting](Troubleshooting)
 
 ---
 *ITGmania >= 1.2.0 - Simply Love >= 5.8.1*
+*(tested on ITGmania 1.3.x / Simply Love 5.9.x)*
